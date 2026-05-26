@@ -6,7 +6,7 @@
  */
 export const CONFIG = {
   // -------- Channel branding (top-left during image scenes) --------
-  channelName: "Beyond the Headline",
+  channelName: "Linda Carterson",
   channelTagline: "The Daily Brief",
 
   // -------- Background video (image scenes only) --------
